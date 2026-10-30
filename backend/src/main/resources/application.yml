@@ -1,0 +1,29 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-ms: ${JWT_EXPIRATION_MS:900000}
+
+app:
+  admin:
+    email: ${APP_ADMIN_EMAIL:}
+    password: ${APP_ADMIN_PASSWORD:}
+
+spring:
+  application:
+    name: quizify-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/quizify}
+    username: ${DB_USERNAME:quizify}
+    password: ${DB_PASSWORD:quizify}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    show-sql: false

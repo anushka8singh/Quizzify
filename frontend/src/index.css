@@ -1,0 +1,193 @@
+/* ═══════════════════════════════════════════════════════════
+   QUIZIFY — Design System & Tokens
+   Playful, Cheerful, Vibrant Pastel Ed-Tech Aesthetic
+   ═══════════════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Cheerful Pastel Colors ────────────────────────────── */
+  --pastel-lavender:      #EAE4F8;
+  --pastel-lavender-deep: #D5C7F5;
+  --pastel-lilac:         #E3D5FC;
+  --pastel-lilac-deep:    #BFA0F5;
+  --pastel-peach:         #FFE3D1;
+  --pastel-peach-deep:    #FFAE80;
+  --pastel-butter:        #FFF8D6;
+  --pastel-yellow:        #FEF08A;
+  --pastel-yellow-deep:   #FACC15;
+  --pastel-mint:          #CEF7E2;
+  --pastel-mint-deep:     #7DE4B0;
+  --pastel-sky:           #D6EEFC;
+  --pastel-sky-deep:      #93C5FD;
+  --pastel-coral:         #FFD6DB;
+  --pastel-coral-deep:    #FB7185;
+  --pastel-pink:          #FCDAEF;
+  --pastel-pink-deep:     #F472B6;
+
+  /* ─── Core Brand Tokens ─────────────────────────────────── */
+  --clr-brand:            #7C3AED;        /* Playful vibrant purple */
+  --clr-brand-dim:        #6D28D9;
+  --clr-brand-soft:       #EAE4F8;
+  --clr-brand-glow:       rgba(124, 58, 237, 0.2);
+
+  /* Cheerful Accent */
+  --clr-accent:           #F97316;        /* Warm cheerful coral orange */
+  --clr-accent-soft:      #FFE8D9;
+
+  /* Status Colors */
+  --clr-success:          #10B981;
+  --clr-success-soft:     #DCFCE7;
+  --clr-danger:           #EF4444;
+  --clr-danger-soft:      #FEE2E2;
+  --clr-warn:             #F59E0B;
+  --clr-warn-soft:        #FEF3C7;
+
+  /* Surfaces — Cheerful Warm Cream & Pure White Cards */
+  --clr-bg:               #FAF7F0;        /* Warm cheerful cream canvas */
+  --clr-bg-accent:        #F4EFE6;
+  --clr-surface:          #FFFFFF;
+  --clr-surface-2:        #FFFDF9;
+  --clr-surface-3:        #F5F0E6;
+  --clr-surface-4:        #EFEAE0;
+
+  /* Inks / Typography */
+  --clr-text:             #231F32;        /* Rich dark plum-charcoal ink */
+  --clr-text-2:           #544E68;        /* Soft readable charcoal */
+  --clr-text-3:           #7E7896;        /* Muted note ink */
+
+  /* Borders & Playful Outlines */
+  --clr-border:           #E8E0D2;
+  --clr-border-2:         #231F32;        /* Chunky pop border */
+  --clr-border-dark:      #231F32;
+
+  /* Radii - Friendly, rounded, organic */
+  --r-xs:                 8px;
+  --r-sm:                 12px;
+  --r-md:                 18px;
+  --r-lg:                 24px;
+  --r-xl:                 32px;
+  --r-pill:               9999px;
+
+  /* Playful Neo-Pop Tactile Drop Shadows */
+  --shadow-pop-sm:        2px 2px 0px #231F32;
+  --shadow-pop:           3.5px 3.5px 0px #231F32;
+  --shadow-pop-lg:        6px 6px 0px #231F32;
+  --shadow-pop-lift:      5px 5px 0px #231F32;
+  --shadow-sm:            0 2px 8px rgba(35, 31, 50, 0.05);
+  --shadow-md:            0 8px 24px rgba(35, 31, 50, 0.07);
+  --shadow-lg:            0 16px 36px rgba(35, 31, 50, 0.08);
+  --shadow-glow:          0 0 24px rgba(124, 58, 237, 0.25);
+
+  /* Focus Ring */
+  --focus-ring:           0 0 0 3px rgba(124, 58, 237, 0.35);
+
+  /* Transitions */
+  --ease-spring:          cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out:             cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast:               140ms;
+  --t-mid:                240ms;
+  --t-slow:               380ms;
+
+  /* Typography Families */
+  --font-heading:         'Fredoka', 'Outfit', system-ui, sans-serif;
+  --font-body:            'Outfit', system-ui, -apple-system, sans-serif;
+  --font-mono:            'JetBrains Mono', monospace;
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 400;
+  color: var(--clr-text);
+  background-color: var(--clr-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Global Reset & Base ──────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--clr-bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(227, 213, 252, 0.35) 0%, transparent 22%),
+    radial-gradient(circle at 90% 15%, rgba(255, 227, 209, 0.4) 0%, transparent 25%),
+    radial-gradient(circle at 85% 85%, rgba(206, 247, 226, 0.35) 0%, transparent 22%),
+    radial-gradient(circle at 15% 90%, rgba(214, 238, 252, 0.4) 0%, transparent 25%),
+    radial-gradient(#E8E0D2 0.75px, transparent 0.75px);
+  background-size: auto, auto, auto, auto, 24px 24px;
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-heading);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--clr-text);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Accessible Focus ─────────────────────────────────────── */
+:where(button, a, input, textarea, select):focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* ─── Custom Cheerful Scrollbar ────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--clr-bg-accent);
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C7F5;
+  border-radius: var(--r-pill);
+  border: 2px solid var(--clr-bg-accent);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BFA0F5;
+}
